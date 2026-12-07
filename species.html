@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Achatina World | Druhy šneků</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header text-center py-4">
+        <a href="index.html" class="site-logo">Achatina World</a>
+        <p class="site-subtitle mb-0">
+            Svět afrických suchozemských šneků
+        </p>
+    </header>
+
+    <nav class="navbar navbar-expand-lg site-navbar" data-bs-theme="dark">
+        <div class="container">
+
+            <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Otevřít navigaci">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Úvod</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="species.html">Druhy šneků</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="care.html">Chov a péče</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="terrarium.html">Terárium</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="food.html">Krmení</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Galerie</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="form.html">Evidence chovu</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="container py-5">
+
+        <nav aria-label="Drobečková navigace">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="index.html">Úvod</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    Druhy šneků
+                </li>
+            </ol>
+        </nav>
+
+        <h1 class="section-title">Druhy afrických šneků</h1>
+
+        <p class="mb-5">
+            Africké suchozemské šneky najdeme v čeledi Achatinidae. Jednotlivé druhy se liší velikostí, vzhledem ulity,
+            zbarvením těla i nároky na životní podmínky. Zde se dozvíte o třech vybraných zástupcích této čeledi.
+        </p>
+
+        <div class="row g-4">
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card info-card h-100">
+
+                    <img src="images/achatina.jpg" class="card-img-top" alt="Achatina achatina">
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h2 class="card-title">Achatina achatina</h2>
+
+                        <p class="card-text">
+                            Je největším suchozemským plžem na světě, dorůst může až cca 20 cm v ulitě. Jedná se o
+                            nejpomaleji rostoucí druh, konečné velikosti se doroste až po několika letech. Rozmnožuje se
+                            od 2 let věku a dožívá se až 10 let.
+                        </p>
+
+                        <button type="button" class="btn btn-forest mt-auto" data-bs-toggle="modal"
+                            data-bs-target="#achatinaModal">Zobrazit detail</button>
+
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card info-card h-100">
+
+                    <img src="images/marginata.jpg" class="card-img-top" alt="Archachatina marginata">
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h2 class="card-title">Archachatina marginata</h2>
+
+                        <p class="card-text">
+                            Vyznačují e zakulaceným apexem a mají kožní výběžek ve tvaru „V“ na konci nohy. Rozmnožují
+                            se od věku 12-18 měsíců. Vejce jsou oproti vejcím Achatin a Lissachatin velká, ve snůšce
+                            bývá 5-12. Archachatiny se dožívají cca 5-8 let.
+                        </p>
+
+                        <button type="button" class="btn btn-forest mt-auto" data-bs-toggle="modal"
+                            data-bs-target="#marginataModal">Zobrazit detail</button>
+
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card info-card h-100">
+
+                    <img src="images/fulica.jpg" class="card-img-top" alt="Lissachatina fulica">
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h2 class="card-title">Lissachatina fulica</h2>
+
+                        <p class="card-text">
+                            Vyznačují se špičatým apexem. Vejce jsou malá, ve snůšce bývá 100-400 vajec a inkubují se
+                            1-2 týdny. Dožívají se cca 3-5 let.
+                        </p>
+
+                        <button type="button" class="btn btn-forest mt-auto" data-bs-toggle="modal"
+                            data-bs-target="#fulicaModal">Zobrazit detail</button>
+
+                    </div>
+                </article>
+            </div>
+
+        </div>
+
+    </main>
+
+    <div class="modal fade" id="achatinaModal" tabindex="-1" aria-labelledby="achatinaModalLabel" aria-hidden="true">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered
+        modal-dialog-scrollable">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title fs-4 fst-italic" id="achatinaModalLabel">Achatina achatina</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <img src="images/achatina.jpg" class="species-modal-img mb-4" alt="Achatina achatina">
+
+                    <h3 class="fs-5">Charakteristika</h3>
+
+                    <p>
+                        Achatina achatina patří mezi největší suchozemské plže na světě. Díky výrazným tmavým pruhům na
+                        ulitě bývá označována jako tygrovaný šnek.
+                    </p>
+
+                    <table class="table table-striped">
+                        <tbody>
+                            <tr>
+                                <th scope="row">Čeleď</th>
+                                <td>Achatinidae</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Původ</th>
+                                <td>Západní Afrika</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Prostředí</th>
+                                <td>Vlhké tropické oblasti</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Ulita</th>
+                                <td>Protáhlá s tygrovanou kresbou</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Potrava</th>
+                                <td>Převážně rostlinná</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h3 class="fs-5">Chov</h3>
+
+                    <p>
+                        Vyžaduje dostatečně prostorné terárium, stabilní teplotu, vysokou vlhkost, vhodný substrát a
+                        stálý přístup ke zdroji vápníku.
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zavřít</button>
+                    <a href="care.html" class="btn btn-forest">Více o chovu</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="marginataModal" tabindex="-1" aria-labelledby="marginataModalLabel" aria-hidden="true">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered
+        modal-dialog-scrollable">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title fs-4 fst-italic" id="marginataModalLabel">Archachatina marginata</h2>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <img src="images/marginata.jpg" class="species-modal-img mb-4" alt="Archachatina marginata">
+
+                    <h3 class="fs-5">Charakteristika</h3>
+
+                    <p>
+                        Archachatina marginata je mohutný suchozemský šnek s robustní ulitou. Od ostatních druhů se
+                        odlišuje především zaobleným vrcholem ulity.
+                    </p>
+
+                    <table class="table table-striped">
+                        <tbody>
+                            <tr>
+                                <th scope="row">Čeleď</th>
+                                <td>Achatinidae</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Původ</th>
+                                <td>Západní a střední Afrika</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Prostředí</th>
+                                <td>Vlhké tropické oblasti</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Ulita</th>
+                                <td>Robustní se zaobleným vrcholem</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Potrava</th>
+                                <td>Převážně rostlinná</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h3 class="fs-5">Chov</h3>
+
+                    <p>
+                        Pro chov je důležité zajistit stabilní teplé a vlhké prostředí, dostatečně hlubokou vrstvu
+                        substrátu, úkryty a pestrou stravu.
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zavřít</button>
+                    <a href="care.html" class="btn btn-forest">Více o chovu</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="fulicaModal" tabindex="-1" aria-labelledby="fulicaModalLabel" aria-hidden="true">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered
+        modal-dialog-scrollable">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title fs-4 fst-italic" id="fulicaModalLabel">Lissachatina fulica</h2>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <img src="images/fulica.jpg" class="species-modal-img mb-4" alt="Lissachatina fulica">
+
+                    <h3 class="fs-5">Charakteristika</h3>
+
+                    <p>
+                        Lissachatina fulica patří mezi nejznámější africké suchozemské šneky. Vyznačuje se protáhlou
+                        kuželovitou ulitou a existuje v různých barevných formách.
+                    </p>
+
+                    <table class="table table-striped">
+                        <tbody>
+                            <tr>
+                                <th scope="row">Čeleď</th>
+                                <td>Achatinidae</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Původ</th>
+                                <td>Východní Afrika</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Prostředí</th>
+                                <td>Tropické oblasti</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Ulita</th>
+                                <td>Protáhlá a kuželovitá</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Potrava</th>
+                                <td>Převážně rostlinná</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h3 class="fs-5">Chov</h3>
+
+                    <p>
+                        Jedná se o velmi přizpůsobivý druh. Potřebuje vhodnou teplotu, vlhkost, pravidelný přísun
+                        čerstvé potravy a dostatek vápníku pro růst ulity.
+                    </p>
+
+                    <div class="alert alert-warning mb-0">
+                        Tento druh je v mnoha oblastech světa invazní, proto je důležité nikdy nevypouštět šneky ani
+                        jejich vajíčka do volné přírody.
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zavřít</button>
+                    <a href="care.html" class="btn btn-forest">Více o chovu</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer text-center py-3">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 Achatina World</p>
+            <small>Vytvořeno v rámci semestrálního projektu do předmětu Responzivní webové stránky.</small>
+        </div>
+    </footer>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

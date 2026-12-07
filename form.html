@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Achatina World | Evidence chovu</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header text-center py-4">
+        <a href="index.html" class="site-logo">Achatina World</a>
+        <p class="site-subtitle mb-0">
+            Svět afrických suchozemských šneků
+        </p>
+    </header>
+
+    <nav class="navbar navbar-expand-lg site-navbar" data-bs-theme="dark">
+        <div class="container">
+
+            <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Otevřít navigaci">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Úvod</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="species.html">Druhy šneků</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="care.html">Chov a péče</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="terrarium.html">Terárium</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="food.html">Krmení</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Galerie</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="form.html">Evidence chovu</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="container py-5">
+
+        <nav aria-label="Drobečková navigace">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="index.html">Úvod</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    Evidence chovu
+                </li>
+            </ol>
+        </nav>
+
+        <h1 class="section-title">Evidence chovu</h1>
+
+        <p class="mb-4">
+            Můžete si vytvořit evidenční kartu svého šnečka a zaznamenávat si informace o jeho růstu, životních
+            podmínkách a zdravotním stavu.
+        </p>
+
+        <form id="snailForm" class="breeding-form needs-validation" novalidate>
+
+            <fieldset>
+
+                <legend class="form-section-title">1. Základní informace</legend>
+
+                <div class="row g-3">
+
+                    <div class="col-12 col-md-6">
+
+                        <label for="snailName" class="form-label">Jméno šneka *</label>
+
+                        <input type="text" class="form-control" id="snailName" name="snailName"
+                            placeholder="Zadejte jméno šneka" maxlength="50" pattern=".*\S.*"
+                            aria-describedby="snailNameFeedback" required>
+
+                        <div class="invalid-feedback" id="snailNameFeedback">
+                            Zadejte jméno šneka.
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6">
+
+                        <label for="species" class="form-label">Druh šneka *</label>
+
+                        <select class="form-select" id="species" name="species" aria-describedby="speciesFeedback"
+                            required>
+
+                            <option value="" selected disabled>Vyberte druh</option>
+                            <option value="Achatina achatina">Achatina achatina</option>
+                            <option value="Archachatina marginata">Archachatina marginata</option>
+                            <option value="Lissachatina fulica">Lissachatina fulica</option>
+                            <option value="Jiný druh">Jiný druh</option>
+
+                        </select>
+
+                        <div class="invalid-feedback" id="speciesFeedback">Vyberte druh šneka.</div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6">
+
+                        <label for="birthDate" class="form-label">Datum narození</label>
+
+                        <input type="date" class="form-control" id="birthDate" name="birthDate"
+                            aria-describedby="birthDateFeedback">
+
+                        <div class="invalid-feedback" id="birthDateFeedback">
+                            Zadejte platné datum narození, které není pozdější než datum pořízení.
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6">
+
+                        <label for="acquisitionDate" class="form-label">Datum pořízení *</label>
+
+                        <input type="date" class="form-control" id="acquisitionDate" name="acquisitionDate"
+                            aria-describedby="acquisitionDateFeedback" required>
+
+                        <div class="invalid-feedback" id="acquisitionDateFeedback">
+                            Zadejte platné datum pořízení šneka. Datum nesmí být v budoucnosti.
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6">
+
+                        <label for="weight" class="form-label">Hmotnost</label>
+
+                        <div class="input-group has-validation">
+
+                            <input type="number" class="form-control" id="weight" name="weight" min="0" step="0.1"
+                                placeholder="0">
+
+                            <span class="input-group-text">g</span>
+
+                            <div class="invalid-feedback">
+                                Zadejte platnou nezápornou hmotnost.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6">
+
+                        <label for="shellLength" class="form-label">Délka ulity</label>
+
+                        <div class="input-group has-validation">
+
+                            <input type="number" class="form-control" id="shellLength" name="shellLength" min="0"
+                                step="0.1" placeholder="0">
+
+                            <span class="input-group-text">cm</span>
+
+                            <div class="invalid-feedback">
+                                Zadejte platnou nezápornou délku ulity.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <label for="colorForm" class="form-label">Barevná forma</label>
+
+                        <input type="text" class="form-control" id="colorForm" name="colorForm"
+                            placeholder="Například albino, rodatzi..." maxlength="80">
+
+                    </div>
+
+                </div>
+
+            </fieldset>
+
+            <fieldset class="mt-5">
+
+                <legend class="form-section-title">2. Podmínky chovu</legend>
+
+                <div class="row g-3">
+
+                    <div class="col-12 col-md-6">
+
+                        <label for="temperature" class="form-label">Teplota</label>
+
+                        <div class="input-group has-validation">
+
+                            <input type="number" class="form-control" id="temperature" name="temperature" step="0.1"
+                                placeholder="0">
+
+                            <span class="input-group-text">°C</span>
+
+                            <div class="invalid-feedback">
+                                Zadejte platnou hodnotu teploty.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6">
+
+                        <label for="humidity" class="form-label">Vlhkost</label>
+
+                        <div class="input-group has-validation">
+
+                            <input type="number" class="form-control" id="humidity" name="humidity" min="0" max="100"
+                                step="1" placeholder="0">
+
+                            <span class="input-group-text">%</span>
+
+                            <div class="invalid-feedback">
+                                Zadejte celé číslo v rozsahu 0 až 100.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <label for="substrate" class="form-label">Typ substrátu</label>
+
+                        <select class="form-select" id="substrate" name="substrate">
+
+                            <option value="">Vyberte substrát</option>
+                            <option value="Kokosový substrát">Kokosový substrát</option>
+                            <option value="Zemina">Zemina</option>
+                            <option value="Smíšený substrát">Smíšený substrát</option>
+                            <option value="Jiný">Jiný</option>
+
+                        </select>
+
+                    </div>
+
+                    <fieldset class="col-12">
+
+                        <legend class="form-label fs-6">Typ chovu</legend>
+
+                        <div class="form-check">
+
+                            <input class="form-check-input" type="radio" name="breedingType" id="single"
+                                value="Samostatný chov" checked>
+                            <label class="form-check-label" for="single">Samostatný chov</label>
+
+                        </div>
+
+                        <div class="form-check">
+
+                            <input class="form-check-input" type="radio" name="breedingType" id="group"
+                                value="Skupinový chov">
+                            <label class="form-check-label" for="group">Skupinový chov</label>
+
+                        </div>
+
+                    </fieldset>
+
+                    <fieldset class="col-12">
+
+                        <legend class="form-label fs-6">Vybavení terária</legend>
+
+                        <div class="row g-2">
+
+                            <div class="col-12 col-md-6">
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="cuttlebone" name="equipment"
+                                        value="Sépiová kost">
+                                    <label class="form-check-label" for="cuttlebone">Sépiová kost</label>
+                                </div>
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="thermometer" name="equipment"
+                                        value="Teploměr">
+                                    <label class="form-check-label" for="thermometer">Teploměr</label>
+                                </div>
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="hygrometer" name="equipment"
+                                        value="Hygrometr">
+                                    <label class="form-check-label" for="hygrometer">Hygrometr (vlhkoměr)</label>
+                                </div>
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="heating" name="equipment"
+                                        value="Topná podložka">
+                                    <label class="form-check-label" for="heating">Topná podložka</label>
+                                </div>
+
+                            </div>
+
+                            <div class="col-12 col-md-6">
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="plants" name="equipment"
+                                        value="Živé rostliny">
+                                    <label class="form-check-label" for="plants">Živé nebo umělé rostliny</label>
+                                </div>
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="hide" name="equipment"
+                                        value="Úkryt">
+                                    <label class="form-check-label" for="hide">Úkryt</label>
+                                </div>
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="misting" name="equipment"
+                                        value="Automatické rosení">
+                                    <label class="form-check-label" for="misting">Automatické rosení</label>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </fieldset>
+
+                </div>
+
+            </fieldset>
+
+            <fieldset class="mt-5">
+
+                <legend class="form-section-title">3. Zdravotní stav a poznámky</legend>
+
+                <fieldset class="mb-4">
+
+                    <legend class="form-label fs-6">Zdravotní stav</legend>
+
+                    <div class="form-check">
+
+                        <input class="form-check-input" type="radio" name="health" id="healthy"
+                            value="Bez zjevných potíží" checked>
+                        <label class="form-check-label" for="healthy">Bez zjevných potíží</label>
+
+                    </div>
+
+                    <div class="form-check">
+
+                        <input class="form-check-input" type="radio" name="health" id="monitoring"
+                            value="Vyžaduje pozorování">
+                        <label class="form-check-label" for="monitoring">Vyžaduje pozorování</label>
+
+                    </div>
+
+                    <div class="form-check">
+
+                        <input class="form-check-input" type="radio" name="health" id="problems"
+                            value="Zdravotní obtíže">
+                        <label class="form-check-label" for="problems">Zdravotní obtíže</label>
+
+                    </div>
+
+                </fieldset>
+
+                <div class="mb-4">
+
+                    <label for="notes" class="form-label">Poznámky</label>
+                    <textarea class="form-control" id="notes" name="notes" rows="5" maxlength="2000"
+                        placeholder="Další informace o šnekovi, jeho chování, krmení nebo zdravotním stavu..."></textarea>
+
+                </div>
+
+            </fieldset>
+
+            <p class="text-muted small">* Povinná pole</p>
+
+            <div class="d-flex flex-wrap gap-2">
+
+                <button type="submit" class="btn btn-forest">Uložit záznam</button>
+
+                <button type="reset" class="btn btn-outline-secondary">Vymazat formulář</button>
+
+            </div>
+
+            <div id="validationMessage" class="alert alert-danger mt-4 mb-0 d-none" role="alert">
+
+                <i class="bi bi-exclamation-circle me-2" aria-hidden="true"></i>
+                <strong>Formulář nelze uložit.</strong> Zkontrolujte zvýrazněná pole a doplňte povinné údaje.
+
+            </div>
+
+            <div id="saveMessage" class="alert alert-success mt-4 mb-0 d-none" role="status">
+
+                <i class="bi bi-check-circle me-2" aria-hidden="true"></i>
+                Záznam byl úspěšně uložen.
+
+            </div>
+
+        </form>
+
+        <section class="mt-5">
+
+            <h2 class="section-title mb-4">Uložené záznamy</h2>
+            <div id="savedRecords" class="row g-4">
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer text-center py-3">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 Achatina World</p>
+            <small>Vytvořeno v rámci semestrálního projektu do předmětu Responzivní webové stránky.</small>
+        </div>
+    </footer>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/form.js"></script>
+
+</body>
+
+</html>

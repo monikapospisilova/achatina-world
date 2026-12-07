@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Achatina World | Fotogalerie</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header text-center py-4">
+        <a href="index.html" class="site-logo">Achatina World</a>
+        <p class="site-subtitle mb-0">
+            Svět afrických suchozemských šneků
+        </p>
+    </header>
+
+    <nav class="navbar navbar-expand-lg site-navbar" data-bs-theme="dark">
+        <div class="container">
+
+            <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Otevřít navigaci">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Úvod</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="species.html">Druhy šneků</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="care.html">Chov a péče</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="terrarium.html">Terárium</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="food.html">Krmení</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Galerie</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="form.html">Evidence chovu</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="container py-5">
+
+        <nav aria-label="Drobečková navigace">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="index.html">Úvod</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    Fotogalerie
+                </li>
+            </ol>
+        </nav>
+
+        <h1 class="section-title">Fotogalerie</h1>
+
+        <p>
+            Můžete nahlédnout do každodenního života afrických suchozemských šneků prostřednictvím fotografií z
+            vlastního chovu.
+        </p>
+
+        <p class="text-muted mb-4">
+            Kliknutím na fotografii zobrazíte její zvětšenou verzi.
+        </p>
+
+        <div class="row g-4">
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <button type="button" class="gallery-card" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                    data-image="images/gallery/photo-1.jpg" data-title="Portrét šneka">
+                    <img src="images/gallery/photo-1.jpg" alt="Portrét šneka" loading="lazy">
+                    <span class="gallery-caption">Portrét šneka</span>
+                </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <button type="button" class="gallery-card" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                    data-image="images/gallery/photo-2.jpg" data-title="Krmení">
+                    <img src="images/gallery/photo-2.jpg" alt="Krmení" loading="lazy">
+                    <span class="gallery-caption">Krmení</span>
+                </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <button type="button" class="gallery-card" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                    data-image="images/gallery/photo-3.jpg" data-title="Terárium">
+                    <img src="images/gallery/photo-3.jpg" alt="Terárium" loading="lazy">
+                    <span class="gallery-caption">Terárium</span>
+                </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <button type="button" class="gallery-card" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                    data-image="images/gallery/photo-4.jpg" data-title="Odpočinek">
+                    <img src="images/gallery/photo-4.jpg" alt="Odpočinek" loading="lazy">
+                    <span class="gallery-caption">Odpočinek</span>
+                </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <button type="button" class="gallery-card" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                    data-image="images/gallery/photo-5.jpg" data-title="Detail ulity">
+                    <img src="images/gallery/photo-5.jpg" alt="Detail ulity" loading="lazy">
+                    <span class="gallery-caption">Detail ulity</span>
+                </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <button type="button" class="gallery-card" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                    data-image="images/gallery/photo-6.jpg" data-title="Průzkum terária">
+                    <img src="images/gallery/photo-6.jpg" alt="Průzkum terária" loading="lazy">
+                    <span class="gallery-caption">Průzkum terária</span>
+                </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <button type="button" class="gallery-card" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                    data-image="images/gallery/photo-7.jpg" data-title="Šnek ve vodě">
+                    <img src="images/gallery/photo-7.jpg" alt="Šnek ve vodě" loading="lazy">
+                    <span class="gallery-caption">Šnek ve vodě</span>
+                </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <button type="button" class="gallery-card" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                    data-image="images/gallery/photo-8.jpg" data-title="Krmení sépiovou kostí">
+                    <img src="images/gallery/photo-8.jpg" alt="Krmení sépiovou kostí" loading="lazy">
+                    <span class="gallery-caption">Krmení sépiovou kostí</span>
+                </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <button type="button" class="gallery-card" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                    data-image="images/gallery/photo-9.jpg" data-title="Detail úst šneka">
+                    <img src="images/gallery/photo-9.jpg" alt="Detail úst šneka" loading="lazy">
+                    <span class="gallery-caption">Detail šneka</span>
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalTitle" aria-hidden="true">
+
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h2 class="modal-title fs-5" id="galleryModalTitle">Fotografie</h2>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zavřít">
+                    </button>
+
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img id="galleryModalImage" class="gallery-modal-image" alt="Zvětšená fotografie">
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zavřít</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer class="site-footer text-center py-3">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 Achatina World</p>
+            <small>Vytvořeno v rámci semestrálního projektu do předmětu Responzivní webové stránky.</small>
+        </div>
+    </footer>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/gallery.js"></script>
+
+</body>
+
+</html>
